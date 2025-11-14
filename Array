@@ -1,0 +1,325 @@
+    //Array 
+
+#include <stdio.h>
+ int main(){
+
+//write a program to print array elements in reverse order
+
+    int number []={55,66,33,88,6,99,39};
+    // Indexing is staring from 0 
+
+    for(int i=6;i>=0;i--){
+        printf("%d\n",number[i]);
+    }
+    return 0;
+}
+
+ //write a program to print all even elements in array
+
+#include <stdio.h>
+int main(){
+ int number []={55,66,33,88,6,99,39};
+
+ for(int i=0;i<7;i++){
+  if(number[i]%2==0){
+    printf("%d\n",number[i]);
+  }
+
+  }
+    return 0;
+ }
+  //write a program to count how many element are present in array
+#include <stdio.h>
+int main(){
+   int count=0;
+  int number[]={55,77,88,99,33,44,55};
+
+
+  for(int i=0;i<7;i++){
+    printf("%d\n",number[i]);
+  }
+  return 0;
+}
+
+   //Write a program to copy one array into another array.
+#include <stdio.h>
+int main(){
+    int source[]={55,77,88,99,33,44,55};
+    int empty[7];
+    for(int i=0;i<7;i++){
+        empty[i]=source[i];
+    }
+     
+        printf("%d\n",empty[5]);
+    
+    return 0;
+}
+
+
+#include <stdio.h>
+int main(){
+
+
+    //write a program to find indexing a element
+    int number[]={55,77,88,99,33,44,55};
+    int element=33;
+    for(int i=0;i<7;i++){
+        if(number[i]==element){
+            printf("Element found at index %d\n",i);
+        }
+    }
+     return 0;
+  }
+    
+
+
+    //input from user and print array elements
+    #include <stdio.h>
+ int main(){
+
+    int roll_no [5];
+    printf("Enter array elements:\n");
+    for (int i=0;i<5;i++){
+        scanf("%d",&roll_no[i]);
+    }
+
+    printf("Entered array elements are:\n");
+    for(int i=0;i<5;i++){
+        printf("%d\n",roll_no[i]);
+    }
+   
+  
+
+   return 0;
+  }
+     
+ //write a program to find sum of array elements
+#include <stdio.h>
+
+int main()
+{
+    int size;
+    printf("Enter size of array 10\n");
+    scanf("%d", &size);
+
+    int arr[size];
+    int sum=0;
+
+for (int i=0; i<size; i++)
+{
+printf("enter the %d element \n", i+1);
+scanf("%d", &arr[i]);
+}
+for ( int i=0; i<size; i++)
+{
+sum = sum + arr[i];
+}
+printf("the sum of %d array elements is %d", size, sum);
+
+
+
+return 0;
+}
+
+
+//write a program to check  the wheather a elements is present or not 
+#include <stdio.h>
+int main (){
+
+
+int size;
+printf("Enter size of array ");
+scanf("%d", &size);
+    int num[size];
+    for (int i=0; i<size; i++)
+    {
+         
+        scanf("%d", &num[i]);
+        
+    }
+    int iselementpresent=0;
+    int length=sizeof(num)/sizeof(num[0]);
+
+
+    int find;
+    printf("Enter which element you have to find");
+    scanf("%d", &find);
+    for(int i=0;i<length;i++){
+        if(num[i]==find){
+
+    iselementpresent=1;
+    break;}
+    }
+    if(iselementpresent==1){
+        printf("Element is present\n");
+
+    }
+    else{
+        printf("Element is not present\n");
+    }
+    return 0;
+
+}
+
+
+// write a program to replace negative elements with zero in an array
+#include <stdio.h>
+
+void  main()
+{
+    int num[]={1,2,-3,5,-6,6,-8,-19};
+    int length=sizeof(num)/sizeof(num[0]);
+    for(int i=0;i<length;i++ ){
+        if(num[i]<0){
+            num[i]=0;
+        }
+    }
+    printf("Values\n");
+        for(int i=0;i<length;i++ ){
+        printf("%d\n",num[i]);
+    }
+}
+
+// write a program to find largest element in an array
+#include <stdio.h>
+int main(){
+    int num[]={55,66,77,88,99,33,22};
+    int length=sizeof(num)/sizeof(num[0]);
+    int largest=num[0];
+    for(int i=1;i<length;i++){
+        if(num[i]>largest){
+            largest=num[i];
+        }
+    }
+    printf("Largest element is %d\n",largest);
+    return 0;
+}
+
+
+// write a program to check wheather element a number is prime or not
+#include <stdio.h>  
+int main(){
+    int number,
+    prime=0;
+    printf("Enter a  number: ");   
+    scanf("%d",&number);
+    for(int i=2;i<=number/2;i++){
+        if(number%i==0){
+            prime=1;
+            break;
+        }
+    }
+    if(prime==1){
+        printf("%d is a prime number\n",number);
+    }
+    else{
+        printf("%d is not a prime number\n",number);
+    }
+    return 0;
+}
+
+
+ //write a program to copy one array into another array.
+#include <stdio.h>
+int main(){
+    int source[]={55,77,88,99,33,44,55};
+    int empty[7];
+    for(int i=0;i<7;i++){
+        empty[i]=source[i];
+    }
+
+    printf("%d\n",empty[5]);
+
+    return 0;
+}
+ // write a program to print prime number form 1 to 100 
+ #include <stdio.h>
+ int main(){
+    int prime;
+    printf("Prime numbers from 1 to 100 are:\n");
+    for(int i=2;i<=100;i++){
+        prime=2;
+        for(int p=2;p<=i/2;p++){
+            if(i%p==0){
+                prime=0;
+                break;
+            }
+        }
+        if(prime==1){
+            printf("%d\n",i);
+        }
+    }
+    return 0;
+ }
+
+
+ // write a program to find largest element in array
+    #include <stdio.h>
+    int main(){
+
+        int num[]={56,3,4,2,4,45,6,4,45,2,5,57,67,34,5,4,46,57,46,45};
+        int length =sizeof(num)/sizeof(num[0]);
+        int largest=1;
+        for(int i=1;i<=length;i++){
+
+
+            if(num[i]>largest){
+                largest=num[i];
+                printf("Largest elements is %d\n",largest);
+                 
+            }
+        }
+        return 0;
+    }
+
+
+    // write a program to find smallest dingit in array;
+
+
+    #include <stdio.h>
+    int main(){
+    
+    int num[]={34,56,78,34,6,7345,9,45,43,5,54};
+    int smallest=num[0];
+    int lenght=sizeof(num)/sizeof(num[0]);
+    
+    
+    for(int i=0;i<=lenght;i++){
+    
+        if(num[i]<smallest){
+            smallest=num[i];
+            printf("smallest elements is %d",smallest);
+        }
+
+
+    }
+
+
+
+    return 0;
+
+    }
+    #include <stdio.h>
+int main(){
+
+
+   // find the maximum element in a array
+   int maximum=0;
+   int num[]={23,34,34,31,56,67,34,23,34};
+    int lenght=sizeof(num)/sizeof(num[0]);
+   for(int i=1;i<=lenght;i++){
+     if(num[i]>maximum){
+            maximum=num[i];
+        }
+    }
+    printf("maximum element is %d\n",maximum);
+    
+    for(int i=1;i<=lenght;i++){
+        if(num[i]==maximum){
+            printf("This Element indexing no  is %d",i);
+        }
+    }
+        
+   
+return 0;
+}
